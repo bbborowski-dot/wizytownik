@@ -8,6 +8,13 @@
 - Funkcje: skanowanie aparatem telefonu, korekta pól przed zapisem z podglądem odczytu OCR, poprawny zapis numerów polskich i zagranicznych, wyszukiwanie po wszystkich polach, branże i filtry, wykrywanie duplikatów, eksport do CSV (Excel, CRM) i vCard, udostępnianie kontaktu, zdjęcie osoby.
 - Dla kogo: networkerzy (BNI, konferencje), zawody zaufania publicznego (prawnicy, doradcy, księgowi, HR), handlowcy w terenie.
 
+## Poradniki
+- [Skaner wizytówek offline na Androida](https://skanerwizytowek.pl/skaner-wizytowek-offline): czym różni się od skanera chmurowego i jak sprawdzić, czy aplikacja działa bez internetu.
+- [Jak przenieść wizytówki do Excela i CRM](https://skanerwizytowek.pl/wizytowki-do-excela): eksport CSV i vCard, polskie znaki (UTF-8), separator, import do CRM.
+- [Skanowanie wizytówek a RODO](https://skanerwizytowek.pl/skanowanie-wizytowek-rodo): dane z wizytówek jako dane osobowe, pytania do dostawcy skanera chmurowego.
+- [Jak uporządkować wizytówki po targach](https://skanerwizytowek.pl/jak-uporzadkowac-wizytowki): zasada 24 godzin, szablon notatki po spotkaniu.
+- [Wizytownik a skanery chmurowe](https://skanerwizytowek.pl/porownanie): porównanie i sytuacje, w których lepsze będzie inne narzędzie.
+
 ## Linki
 - [Strona aplikacji](https://skanerwizytowek.pl/)
 - [Google Play](https://play.google.com/store/apps/details?id=pl.wizytownik.app)
